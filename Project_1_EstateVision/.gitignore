@@ -1,0 +1,13 @@
+# Trained models & pipelines
+*.pkl
+*.joblib
+
+# Data files
+*.csv
+
+# Experiment outputs
+runs/
+logs/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
