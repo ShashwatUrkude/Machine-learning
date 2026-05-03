@@ -1,0 +1,23 @@
+name: copper
+
+data:
+  input_csv: data/processed/copper_features_v1.csv
+  raster_dir: data/raw/copper/rasters
+
+target_column: Cu_presence
+
+model:
+  rf:
+    n_estimators: 200
+    max_depth: null
+
+  xgb:
+    n_estimators: 200
+    max_depth: 6
+    learning_rate: 0.05
+
+split:
+  train_ratio: 0.8
+
+output:
+  model_dir: models/copper/

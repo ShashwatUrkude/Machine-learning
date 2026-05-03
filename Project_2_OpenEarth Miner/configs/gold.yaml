@@ -1,0 +1,23 @@
+name: gold
+
+data:
+  input_csv: data/processed/gold_features_v1.csv
+  raster_dir: data/raw/gold/rasters
+
+target_column: Au_presence
+
+model:
+  rf:
+    n_estimators: 200
+    max_depth: null
+
+  xgb:
+    n_estimators: 200
+    max_depth: 6
+    learning_rate: 0.05
+
+split:
+  train_ratio: 0.8
+
+output:
+  model_dir: models/gold/
